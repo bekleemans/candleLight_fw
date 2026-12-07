@@ -75,8 +75,8 @@ jobs:
       run: |
         cat build/CMakeFiles/CMakeConfigureLog.yaml || true
         
-    - name: Upload firmware
+    - name: Upload all firmware
       uses: actions/upload-artifact@v6
       with:
-        name: candleLight_fw
-        path: build/candleLight_fw.bin
+        name: all_candleLight_fw
+        path: build/*.bin
