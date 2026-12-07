@@ -74,3 +74,9 @@ jobs:
       if: ${{ failure() }}
       run: |
         cat build/CMakeFiles/CMakeConfigureLog.yaml || true
+        
+    - name: Upload firmware
+      uses: actions/upload-artifact@v6
+      with:
+        name: candleLight_fw
+        path: build/candleLight_fw.bin
